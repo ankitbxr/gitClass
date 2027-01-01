@@ -20,9 +20,6 @@ const sentence = [
   "Waqt ki kadar karo, waqt badalna sikha dega.",
   "Har din kuch naya seekho aur aage badho.",
   "Mehnat ka koi shortcut nahi hota, sirf dedication hota hai.",
-  "Girkar sambhalna hi asli jeet ki pehchaan hai.",
-  "Aaj padho, kal apne sapno ko jiyo.",
-  "Mushkilein jitni badi hongi, jeet utni khaas hogi."
 ];
 
 
